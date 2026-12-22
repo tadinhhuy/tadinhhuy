@@ -9,21 +9,17 @@ Hi 👋 I'm Huy, a frontend engineer from Vietnam with 6+ years of experience bu
 
 ## Domains I've worked in
 
-| Domain | Kind of product |
-|:--|:--|
-| 🎓 **EdTech** | Online learning platforms |
-| 📊 **Big data** | Internal data platforms for enterprise teams |
-| 🏢 **HR & IT asset management** | B2B enterprise software (ERP) |
+| Domain                          | Kind of product                              |
+| :------------------------------ | :------------------------------------------- |
+| 🎓 **EdTech**                   | Online learning platforms                    |
+| 📊 **Big data**                 | Internal data platforms for enterprise teams |
+| 🏢 **HR & IT asset management** | B2B enterprise software (ERP)                |
 
 ## Tech stack
 
 **Frontend**
 
-<img src="./icons/typescript.svg" width="88" height="78" alt="TypeScript"><img src="./icons/javascript.svg" width="88" height="78" alt="JavaScript"><img src="./icons/react.svg" width="88" height="78" alt="React"><img src="./icons/next-js.svg" width="88" height="78" alt="Next.js"><img src="./icons/html.svg" width="88" height="78" alt="HTML"><img src="./icons/css.svg" width="88" height="78" alt="CSS"><img src="./icons/tailwind-css.svg" width="88" height="78" alt="Tailwind CSS"><img src="./icons/sass.svg" width="88" height="78" alt="Sass"><img src="./icons/material-ui.svg" width="88" height="78" alt="Material UI">
-
-**Libraries**
-
-<img src="./icons/redux.svg" width="88" height="78" alt="Redux"><img src="./icons/zustand.svg" width="88" height="78" alt="Zustand"><img src="./icons/tanstack-query.svg" width="88" height="78" alt="TanStack Query"><img src="./icons/react-hook-form.svg" width="88" height="78" alt="React Hook Form"><img src="./icons/zod.svg" width="88" height="78" alt="Zod"><img src="./icons/ant-design.svg" width="88" height="78" alt="Ant Design"><img src="./icons/shadcn-ui.svg" width="88" height="78" alt="shadcn/ui"><img src="./icons/storybook.svg" width="88" height="78" alt="Storybook"><img src="./icons/react-testing-library.svg" width="88" height="78" alt="React Testing Library">
+<img src="./icons/typescript.svg" width="88" height="78" alt="TypeScript"><img src="./icons/javascript.svg" width="88" height="78" alt="JavaScript"><img src="./icons/react.svg" width="88" height="78" alt="React"><img src="./icons/next-js.svg" width="88" height="78" alt="Next.js"><img src="./icons/html.svg" width="88" height="78" alt="HTML"><img src="./icons/css.svg" width="88" height="78" alt="CSS"><img src="./icons/tailwind-css.svg" width="88" height="78" alt="Tailwind CSS"><img src="./icons/sass.svg" width="88" height="78" alt="Sass"><img src="./icons/material-ui.svg" width="88" height="78" alt="Material UI"><img src="./icons/redux.svg" width="88" height="78" alt="Redux"><img src="./icons/zustand.svg" width="88" height="78" alt="Zustand"><img src="./icons/tanstack-query.svg" width="88" height="78" alt="TanStack Query"><img src="./icons/react-hook-form.svg" width="88" height="78" alt="React Hook Form"><img src="./icons/zod.svg" width="88" height="78" alt="Zod"><img src="./icons/ant-design.svg" width="88" height="78" alt="Ant Design"><img src="./icons/shadcn-ui.svg" width="88" height="78" alt="shadcn/ui"><img src="./icons/storybook.svg" width="88" height="78" alt="Storybook"><img src="./icons/react-testing-library.svg" width="88" height="78" alt="React Testing Library">
 
 **Backend & API**
 
