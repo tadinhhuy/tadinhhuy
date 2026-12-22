@@ -1,32 +1,40 @@
-Ta Dinh Huy, Frontend Engineer. React, Next.js, TypeScript and NestJS.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
+  <img src="./header-light.svg" width="100%" alt="Ta Dinh Huy, Frontend Engineer. React, Next.js, TypeScript and NestJS.">
+</picture>
 
-Hi 👋 I'm Huy, a frontend engineer from Vietnam with 6+ years of experience building scalable web applications with React, Next.js and TypeScript. I also work with Node.js and NestJS on the API side.
+Hi 👋 I'm Huy, a frontend engineer from Vietnam with 6+ years of experience building scalable web applications with **React**, **Next.js** and **TypeScript**. I also work with **Node.js** and **NestJS** on the API side.
 
-LinkedIn · Email
+**[LinkedIn](https://linkedin.com/in/huytd11)** · **[Email](mailto:tadinhhuy96@gmail.com)**
 
-Domains I've worked in
-Domain	Kind of product
-🎓 EdTech	Online learning platforms
-📊 Big data	Internal data platforms for enterprise teams
-🏢 HR & IT asset management	B2B enterprise software (ERP)
-Tech stack
+## Domains I've worked in
 
-Frontend
+| Domain | Kind of product |
+|:--|:--|
+| 🎓 **EdTech** | Online learning platforms |
+| 📊 **Big data** | Internal data platforms for enterprise teams |
+| 🏢 **HR & IT asset management** | B2B enterprise software (ERP) |
 
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TypeScript.svg" width="48" height="48" alt="TypeScript" title="TypeScript"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JavaScript.svg" width="48" height="48" alt="JavaScript" title="JavaScript"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/React-Dark.svg" width="48" height="48" alt="React" title="React"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NextJS-Dark.svg" width="48" height="48" alt="Next.js" title="Next.js"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/HTML.svg" width="48" height="48" alt="HTML" title="HTML"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CSS.svg" width="48" height="48" alt="CSS" title="CSS"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TailwindCSS-Dark.svg" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Sass.svg" width="48" height="48" alt="Sass" title="Sass"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/MaterialUI-Dark.svg" width="48" height="48" alt="Material UI" title="Material UI"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Redux.svg" width="48" height="48" alt="Redux" title="Redux">
+## Tech stack
 
-Libraries
+**Frontend**
 
-Zustand, TanStack Query, React Hook Form, Zod, Ant Design, shadcn/ui, Storybook, React Testing Library
+<img src="./icons/typescript.svg" width="88" height="78" alt="TypeScript"><img src="./icons/javascript.svg" width="88" height="78" alt="JavaScript"><img src="./icons/react.svg" width="88" height="78" alt="React"><img src="./icons/next-js.svg" width="88" height="78" alt="Next.js"><img src="./icons/html.svg" width="88" height="78" alt="HTML"><img src="./icons/css.svg" width="88" height="78" alt="CSS"><img src="./icons/tailwind-css.svg" width="88" height="78" alt="Tailwind CSS"><img src="./icons/sass.svg" width="88" height="78" alt="Sass"><img src="./icons/material-ui.svg" width="88" height="78" alt="Material UI">
 
-Backend & API
+**Libraries**
 
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NodeJS-Dark.svg" width="48" height="48" alt="Node.js" title="Node.js"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NestJS-Dark.svg" width="48" height="48" alt="NestJS" title="NestJS"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/GraphQL-Dark.svg" width="48" height="48" alt="GraphQL" title="GraphQL"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Apollo.svg" width="48" height="48" alt="Apollo" title="Apollo"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/AWS-Dark.svg" width="48" height="48" alt="AWS S3" title="AWS S3">
+<img src="./icons/redux.svg" width="88" height="78" alt="Redux"><img src="./icons/zustand.svg" width="88" height="78" alt="Zustand"><img src="./icons/tanstack-query.svg" width="88" height="78" alt="TanStack Query"><img src="./icons/react-hook-form.svg" width="88" height="78" alt="React Hook Form"><img src="./icons/zod.svg" width="88" height="78" alt="Zod"><img src="./icons/ant-design.svg" width="88" height="78" alt="Ant Design"><img src="./icons/shadcn-ui.svg" width="88" height="78" alt="shadcn/ui"><img src="./icons/storybook.svg" width="88" height="78" alt="Storybook"><img src="./icons/react-testing-library.svg" width="88" height="78" alt="React Testing Library">
 
-Testing & tooling
+**Backend & API**
 
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Cypress-Dark.svg" width="48" height="48" alt="Cypress" title="Cypress"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Vitest-Dark.svg" width="48" height="48" alt="Vitest" title="Vitest"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Jest.svg" width="48" height="48" alt="Jest" title="Jest"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Sentry.svg" width="48" height="48" alt="Sentry" title="Sentry"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Vite-Dark.svg" width="48" height="48" alt="Vite" title="Vite"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg" width="48" height="48" alt="Git" title="Git"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Figma-Dark.svg" width="48" height="48" alt="Figma" title="Figma">
-What I care about
-Performance: fast pages and healthy Core Web Vitals.
-Reliability: meaningful tests and production monitoring.
-Maintainability: modular architecture and shared design systems.
+<img src="./icons/node-js.svg" width="88" height="78" alt="Node.js"><img src="./icons/nestjs.svg" width="88" height="78" alt="NestJS"><img src="./icons/graphql.svg" width="88" height="78" alt="GraphQL"><img src="./icons/apollo.svg" width="88" height="78" alt="Apollo"><img src="./icons/aws-s3.svg" width="88" height="78" alt="AWS S3">
+
+**Testing & tooling**
+
+<img src="./icons/cypress.svg" width="88" height="78" alt="Cypress"><img src="./icons/vitest.svg" width="88" height="78" alt="Vitest"><img src="./icons/jest.svg" width="88" height="78" alt="Jest"><img src="./icons/sentry.svg" width="88" height="78" alt="Sentry"><img src="./icons/vite.svg" width="88" height="78" alt="Vite"><img src="./icons/git.svg" width="88" height="78" alt="Git"><img src="./icons/figma.svg" width="88" height="78" alt="Figma">
+
+## What I care about
+
+- **Performance:** fast pages and healthy Core Web Vitals.
+- **Reliability:** meaningful tests and production monitoring.
+- **Maintainability:** modular architecture and shared design systems.
